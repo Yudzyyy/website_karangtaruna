@@ -24,7 +24,7 @@ export const siteData = {
   ],
 
   about: {
-    vision: 'Mewujudkan pemuda dusun yang berakhlak mulia, kreatif, inovatif, dan berdaya saing tinggi dalam pembangunan masyarakat.',
+    vision: 'Mewujudkan pemuda dusun Duwet-Ngalasan yang berakhlak mulia, kreatif, inovatif, dan berdaya saing tinggi dalam pembangunan masyarakat.',
     mission: [
       'Memberdayakan potensi generasi muda',
       'Mengembangkan kreativitas dan inovasi',
@@ -60,49 +60,57 @@ export const siteData = {
     }
   ],
 
-  programs: [
-    {
-      icon: 'fas fa-book-reader',
-      title: 'Jimpitan',
-      description: 'Pengambilan uang jimpitan',
-      frequency: 'Harian'
-    },
-    {
-      icon: 'fas fa-briefcase',
-      title: 'Kewirausahaan',
-      description: 'Workshop dan mentoring bisnis untuk mengembangkan jiwa entrepreneur generasi muda.',
-      frequency: 'Mingguan'
-    },
-    {
-      icon: 'fas fa-hands-helping',
-      title: 'Bakti Sosial',
-      description: 'Kegiatan pengabdian masyarakat untuk membantu warga yang membutuhkan.',
-      frequency: 'Bulanan'
-    },
-    {
-      icon: 'fas fa-trophy',
-      title: 'Olahraga',
-      description: 'Turnamen dan latihan rutin untuk menjaga kesehatan dan sportivitas.',
-      frequency: 'Mingguan'
-    },
-    {
-      icon: 'fas fa-palette',
-      title: 'Seni & Budaya',
-      description: 'Pelestarian budaya lokal melalui seni tari, musik, dan kesenian tradisional.',
-      frequency: 'Bulanan'
-    },
-    {
-      icon: 'fas fa-seedling',
-      title: 'Lingkungan',
-      description: 'Program penghijauan dan kampanye peduli lingkungan untuk dusun yang lebih hijau.',
-      frequency: 'Triwulan'
-    }
-  ],
+programs: [
+  {
+    title: 'Jimpitan',
+    description: 'Kegiatan gotong royong berupa pengumpulan iuran harian untuk mendukung kegiatan sosial dan kas organisasi.',
+    frequency: 'Setiap hari',
+    icon: 'fas fa-hand-holding-heart',
+    image: '/img/program/jimpitan.jpg'
+  },
+  {
+    title: 'Lomba Agustusan',
+    description: 'Berbagai perlombaan untuk memeriahkan Hari Kemerdekaan Republik Indonesia dan mempererat kebersamaan warga.',
+    frequency: 'Setiap Agustus',
+    icon: 'fas fa-trophy',
+    image: '/img/program/lomba.jpg'
+  },
+  {
+    title: 'Olahraga Rutin',
+    description: 'Kegiatan olahraga bersama untuk menjaga kesehatan dan memperkuat solidaritas antar pemuda.',
+    frequency: 'Setiap hari',
+    icon: 'fas fa-running',
+    image: '/img/program/olahraga.jpg'
+  },
+  {
+    title: 'Sinoman',
+    description: 'Kegiatan sosial membantu warga yang sedang melaksanakan hajatan pernikahan sebagai bentuk solidaritas.',
+    frequency: 'Jika ada warga menikah',
+    icon: 'fas fa-hands-helping',
+    image: '/img/program/sinoman.jpg'
+  },
+  {
+    title: 'Tanam Pohon',
+    description: 'Program pelestarian lingkungan untuk menjaga keseimbangan alam dan keindahan dusun.',
+    frequency: 'Setahun sekali',
+    icon: 'fas fa-seedling',
+    image: '/img/program/tanampohon.jpg'
+  },
+  {
+    title: 'Tirakatan',
+    description: 'Kegiatan doa dan refleksi bersama dalam rangka memperingati Hari Kemerdekaan Republik Indonesia.',
+    frequency: 'Setiap Agustus',
+    icon: 'fas fa-flag',
+    image: '/img/program/tirakatan.jpg'
+  }
+],
+
+
 
   structure: [
     { name: 'Fariz Chandra', position: 'Ketua Umum', icon: 'fas fa-user-tie', quote: '"Bersama membangun masa depan"' },
     { name: 'Ririh Prabandari', position: 'Wakil Ketua', icon: 'fas fa-user-friends', quote: '"Kreativitas adalah kunci"' },
-    { name: 'Ajik Santoso', position: 'Sekretaris', icon: 'fas fa-user-edit', quote: '"Tertib administrasi, sukses organisasi"' },
+    { name: 'Ajik', position: 'Sekretaris', icon: 'fas fa-user-edit', quote: '"Tertib administrasi, sukses organisasi"' },
     { name: 'Rofiq Nur', position: 'Bendahara', icon: 'fas fa-user-check', quote: '"Transparan dan akuntabel"' },
     { name: 'Jajang Pras', position: 'Divisi Program', icon: 'fas fa-tasks', quote: '"Inovasi tanpa henti"' },
     { name: 'Bima Wahyu', position: 'Divisi Humas', icon: 'fas fa-bullhorn', quote: '"Komunikasi adalah jembatan"' },
@@ -110,62 +118,62 @@ export const siteData = {
     { name: 'Anggi Dwi', position: 'Divisi Media', icon: 'fas fa-paint-brush', quote: '"Media adalah branding"' }
   ],
 
-  gallery: [
-    { 
-      title: 'Bakti Sosial', 
-      date: '23 Mei 2025', 
-      icon: 'fas fa-hands-helping',
-      image: '/src/assets/images/gallery/bukber.JPG'
-    },
-    { 
-      title: 'Kolaborasi Kegiatan', 
-      date: '21 Desember 2024', 
-      icon: 'fas fa-users',
-      image: '/src/assets/images/gallery/kolabkkn.jpg'
-    },
-    { 
-      title: 'Lomba Kegiatan', 
-      date: '21 Desember 2024', 
-      icon: 'fas fa-trophy',
-      image: '/src/assets/images/gallery/lomba.JPG'
-    },
-    { 
-      title: 'Makrab 1', 
-      date: '1 Juni 2025', 
-      icon: 'fas fa-campground',
-      image: '/src/assets/images/gallery/makrab1.jpg'
-    },
-    { 
-      title: 'Makrab 2', 
-      date: '1 Juni 2025', 
-      icon: 'fas fa-hiking',
-      image: '/src/assets/images/gallery/makrab2.jpg'
-    },
-    { 
-      title: 'Reorganisasi', 
-      date: '28 Desember 2024', 
-      icon: 'fas fa-sitemap',
-      image: '/src/assets/images/gallery/reorganisasi.JPG'
-    },
-    { 
-      title: 'Sinoman', 
-      date: '17 Desember 2024', 
-      icon: 'fas fa-praying-hands',
-      image: '/src/assets/images/gallery/Sinoman.jpeg'
-    },
-    { 
-      title: 'Tirakatan 1', 
-      date: '31 Agustus 2025', 
-      icon: 'fas fa-flag',
-      image: '/src/assets/images/gallery/tirakatan1.JPG'
-    },
-    { 
-      title: 'Tirakatan 2', 
-      date: '18 Agustus 2025', 
-      icon: 'fas fa-fire',
-      image: '/src/assets/images/gallery/tirakatan2.JPG'
-    }
-  ],
+gallery: [
+  {
+    title: 'Buka Bersama',
+    date: 'Ramadhan 2024',
+    tag: 'Keagamaan',
+    image: '/img/gallery/bukber.jpg'
+  },
+  {
+    title: 'Kolaborasi KKN',
+    date: '2024',
+    tag: 'Kolaborasi',
+    image: '/img/gallery/kolabkkn.jpg'
+  },
+  {
+    title: 'Lomba Desa',
+    date: 'Agustus 2025',
+    tag: 'Event',
+    image: '/img/gallery/lomba.jpg'
+  },
+  {
+    title: 'Makrab Karang Taruna',
+    date: '2025',
+    tag: 'Organisasi',
+    image: '/img/gallery/makrab1.jpg'
+  },
+  {
+    title: 'Makrab Karang Taruna',
+    date: '2025',
+    tag: 'Organisasi',
+    image: '/img/gallery/makrab2.jpg'
+  },
+  {
+    title: 'Reorganisasi Kepengurusan',
+    date: '2025',
+    tag: 'Organisasi',
+    image: '/img/gallery/reorganisasi.jpg'
+  },
+  {
+    title: 'Tradisi Sinoman',
+    date: '2025',
+    tag: 'Budaya',
+    image: '/img/gallery/sinoman.jpg'
+  },
+  {
+    title: 'Tirakatan HUT RI',
+    date: 'Agustus 2025',
+    tag: 'Nasional',
+    image: '/img/gallery/tirakatan1.jpg'
+  },
+  {
+    title: 'Tirakatan HUT RI',
+    date: 'Agustus 2025',
+    tag: 'Nasional',
+    image: '/img/gallery/tirakatan2.jpg'
+  }
+],
 
   map: {
     center: { lat: -7.5465917, lng: 110.9116757 },  // Balai Desa Brujul sebagai center
